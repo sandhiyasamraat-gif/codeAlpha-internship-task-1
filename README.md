@@ -97,6 +97,10 @@ CodeAlpha_Sensor_Based_Simulation/
 ## 🎓 Conclusion
 This project demonstrates a simple yet effective biomedical temperature monitoring system using Arduino. It provides real-time temperature measurement with visual and audible alerts, making it suitable as an educational prototype for biomedical engineering and IoT healthcare applications.
 
+
+## 📜 License
+
+This project was developed for educational purposes as part of the CodeAlpha IoT Internship.
 ---
 
 ## 👩‍💻 Developed By
